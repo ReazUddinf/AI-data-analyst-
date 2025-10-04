@@ -1,0 +1,30 @@
+# Virtual environment
+venv/
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.swp
+
+# Mac/Linux system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Jupyter stuff (if you ever use notebooks)
+.ipynb_checkpoints/
